@@ -2,7 +2,7 @@
 
 Source for [fujin.flyokai.com](https://fujin.flyokai.com/), built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 
-**This repo holds only the renderer** — config, theme, CI. The Markdown content is **synced from [`flyokai/flyokai`](https://github.com/flyokai/flyokai)** (the `fujin-shuttle-docs/docs/` directory) at build time. Editing `docs/*.md` here has no effect; the next sync overwrites it.
+**This repo holds only the renderer** — config, theme, CI. The Markdown content is **synced from `flyokai/flyokai` (private)** (the `fujin-shuttle-docs/docs/` directory) at build time. Editing `docs/*.md` here has no effect; the next sync overwrites it.
 
 ## How it works
 
